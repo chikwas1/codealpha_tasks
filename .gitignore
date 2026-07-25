@@ -1,0 +1,14 @@
+# Environment variables (IGNORED FOR SECURITY)
+.env
+.env.*
+!.env.example
+
+# Node dependencies
+node_modules/
+
+# Logs
+*.log
+
+# OS Junk Files
+.DS_Store
+Thumbs.db
